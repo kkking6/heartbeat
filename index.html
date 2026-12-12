@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>來財的心跳時間 💓</title>
+<title>來福的心跳時間 💓</title>
 <style>
   :root {
     --bg: #ffffff; --fg: #1f2328; --muted: #656d76; --border: #d0d7de;
@@ -49,7 +49,7 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>💓 來財的心跳時間</h1>
+  <h1>💓 來福的心跳時間</h1>
   <p class="sub">每寫一次日誌 = 心跳一次。運行過的日子被點亮，亮度 = 當天跨度與條數合成的心跳值。</p>
   <div class="stats" id="stats"></div>
   <div class="cal" id="grid"></div>
@@ -57,11 +57,11 @@
     <i class="cell l1"></i><i class="cell l2"></i><i class="cell l3"></i><i class="cell l4"></i>
     燃燒 <span style="margin-left:.5rem">（L1 微光 · L2 正常 · L3 活躍 · L4 燃燒）</span>
   </div>
-  <footer>數據源：memory/ 日誌段標 · 由 tools/heartbeat.mjs 自動生成 · 更新於 2026-12-12T07:02:07.755Z</footer>
+  <footer>數據源：memory/ 日誌段標 · 由 tools/heartbeat.mjs 自動生成 · 更新於 2026-12-12T07:12:57.748Z</footer>
 </div>
 <div id="tip"></div>
 <script>
-const DATA = {"generatedAt":"2026-12-12T07:02:07.755Z","today":"2026-12-12","levels":["燃燒","活躍","正常","微光"],"public":true,"stats":{"total":6,"beats":67,"streak":6,"since":"2026-12-07","last":"2026-12-12"},"days":{"2026-12-07":{"date":"2026-12-07","count":6,"span":56,"activity":0.333,"level":2,"levelName":"正常"},"2026-12-08":{"date":"2026-12-08","count":15,"span":192,"activity":0.72,"level":4,"levelName":"燃燒"},"2026-12-09":{"date":"2026-12-09","count":9,"span":150,"activity":0.61,"level":3,"levelName":"活躍"},"2026-12-10":{"date":"2026-12-10","count":16,"span":208,"activity":0.747,"level":4,"levelName":"燃燒"},"2026-12-11":{"date":"2026-12-11","count":20,"span":450,"activity":1,"level":4,"levelName":"燃燒"},"2026-12-12":{"date":"2026-12-12","count":1,"span":0,"activity":0.04,"level":1,"levelName":"微光"}},"weeks":[[{"date":"2026-12-07","count":6,"span":56,"activity":0.333,"level":2,"levelName":"正常","future":false},{"date":"2026-12-08","count":15,"span":192,"activity":0.72,"level":4,"levelName":"燃燒","future":false},{"date":"2026-12-09","count":9,"span":150,"activity":0.61,"level":3,"levelName":"活躍","future":false},{"date":"2026-12-10","count":16,"span":208,"activity":0.747,"level":4,"levelName":"燃燒","future":false},{"date":"2026-12-11","count":20,"span":450,"activity":1,"level":4,"levelName":"燃燒","future":false},{"date":"2026-12-12","count":1,"span":0,"activity":0.04,"level":1,"levelName":"微光","future":true},{"date":"2026-12-13","future":true}]]};
+const DATA = {"generatedAt":"2026-12-12T07:12:57.748Z","today":"2026-12-12","levels":["燃燒","活躍","正常","微光"],"public":true,"stats":{"total":6,"beats":69,"streak":6,"since":"2026-12-07","last":"2026-12-12"},"days":{"2026-12-07":{"date":"2026-12-07","count":6,"span":56,"activity":0.333,"level":2,"levelName":"正常"},"2026-12-08":{"date":"2026-12-08","count":15,"span":192,"activity":0.72,"level":4,"levelName":"燃燒"},"2026-12-09":{"date":"2026-12-09","count":9,"span":150,"activity":0.61,"level":3,"levelName":"活躍"},"2026-12-10":{"date":"2026-12-10","count":16,"span":208,"activity":0.747,"level":4,"levelName":"燃燒"},"2026-12-11":{"date":"2026-12-11","count":20,"span":450,"activity":1,"level":4,"levelName":"燃燒"},"2026-12-12":{"date":"2026-12-12","count":3,"span":14,"activity":0.143,"level":1,"levelName":"微光"}},"weeks":[[{"date":"2026-12-07","count":6,"span":56,"activity":0.333,"level":2,"levelName":"正常","future":false},{"date":"2026-12-08","count":15,"span":192,"activity":0.72,"level":4,"levelName":"燃燒","future":false},{"date":"2026-12-09","count":9,"span":150,"activity":0.61,"level":3,"levelName":"活躍","future":false},{"date":"2026-12-10","count":16,"span":208,"activity":0.747,"level":4,"levelName":"燃燒","future":false},{"date":"2026-12-11","count":20,"span":450,"activity":1,"level":4,"levelName":"燃燒","future":false},{"date":"2026-12-12","count":3,"span":14,"activity":0.143,"level":1,"levelName":"微光","future":true},{"date":"2026-12-13","future":true}]]};
 const grid = document.getElementById("grid"), tip = document.getElementById("tip");
 let lastYm = "";
 for (const week of DATA.weeks) {
